@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&family=Roboto+Mono:wght@500;700&display=swap');
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1080px;height:1080px;font-family:Roboto,Arial,sans-serif;overflow:hidden}
+.c{position:relative;width:1080px;height:1080px;background:radial-gradient(circle at 85% 10%,#e3f7e9 0,#f4fbf6 40%,#ffffff 75%);padding:64px 72px;color:#1b1d3a}
+.grid{position:absolute;inset:0;background-image:linear-gradient(#1faa4c0d 1px,transparent 1px),linear-gradient(90deg,#1faa4c0d 1px,transparent 1px);background-size:54px 54px}
+.chart{position:absolute;left:0;bottom:120px;width:1080px;height:300px}
+.top{position:relative;display:flex;justify-content:space-between;align-items:center}
+.logo{display:flex;align-items:center;gap:10px;font-weight:900;font-size:30px;letter-spacing:1px;color:#1b1d3a}
+.logo .x{color:#1faa4c}
+.mark{width:40px;height:40px;border-radius:10px;background:#1faa4c;display:grid;place-items:center}
+.pill{background:#1b1d3a;color:#fff;font-weight:700;font-size:17px;letter-spacing:1.5px;padding:10px 18px;border-radius:8px}
+h1{position:relative;margin-top:58px;font-size:76px;line-height:1.02;font-weight:900;letter-spacing:-1.5px;text-transform:uppercase;max-width:560px}
+h1 em{font-style:normal;color:#1faa4c}
+.sub{position:relative;margin-top:22px;font-size:26px;color:#4a4d6b;max-width:470px;line-height:1.4}
+.sub b{color:#1b1d3a}
+.cta{position:absolute;left:72px;top:640px;display:inline-flex;align-items:center;gap:12px;background:#1faa4c;color:#fff;font-weight:700;font-size:26px;padding:20px 34px;border-radius:12px;box-shadow:0 14px 30px #1faa4c55}
+.foot{position:absolute;left:0;right:0;bottom:0;height:120px;background:#1b1d3a;display:flex;align-items:center;justify-content:space-between;padding:0 72px}.fine{font-size:15px;color:#a9abc4;max-width:560px;line-height:1.45}.perks{color:#fff;font-weight:700;font-size:20px;text-align:right;line-height:1.5}.perks span{color:#3fd06b}
+/* receipt */
+.receipt{position:absolute;right:72px;top:170px;width:400px;background:#fff;border-radius:18px 18px 0 0;padding:34px 32px 46px;transform:rotate(4deg);box-shadow:0 30px 60px #1b1d3a2e;font-family:'Roboto Mono',monospace;color:#1b1d3a}
+.receipt:after{content:"";position:absolute;left:0;right:0;bottom:-18px;height:18px;background:radial-gradient(circle at 10px 0,transparent 10px,#fff 10.5px) -10px 0/20px 18px repeat-x}
+.rh{text-align:center;font-family:Roboto;font-weight:900;font-size:22px;letter-spacing:1px}
+.rh small{display:block;font-weight:500;font-size:14px;color:#7a7d95;letter-spacing:2px;margin-top:6px}
+.dash{border-top:2px dashed #d5d7e3;margin:22px 0}
+.row{display:flex;justify-content:space-between;font-size:19px;margin:14px 0}
+.row span:last-child{font-weight:700}
+.g{color:#1faa4c}
+.total{display:flex;justify-content:space-between;align-items:baseline}
+.total .l{font-size:18px;font-weight:700}
+.total .v{font-family:Roboto;font-weight:900;font-size:76px;color:#1b1d3a;letter-spacing:-2px}
+.total .v small{font-size:20px;font-weight:500;color:#7a7d95;letter-spacing:0}
+.paid{position:absolute;right:-20px;bottom:24px;transform:rotate(-14deg);border:5px solid #1faa4c;color:#1faa4c;font-family:Roboto;font-weight:900;font-size:30px;padding:8px 16px;border-radius:10px;letter-spacing:2px;background:#ffffffd9}
+.bar{text-align:center;margin-top:8px;font-size:12px;color:#9a9cb3;letter-spacing:3px}
+.barcode{height:46px;margin-top:18px;background:repeating-linear-gradient(90deg,#1b1d3a 0 3px,transparent 3px 6px,#1b1d3a 6px 7px,transparent 7px 11px,#1b1d3a 11px 15px,transparent 15px 17px)}
+.badge{position:absolute;right:420px;top:560px;width:150px;height:150px;border-radius:50%;background:#1faa4c;color:#fff;display:grid;place-items:center;text-align:center;font-weight:900;font-size:46px;line-height:.9;box-shadow:0 0 0 10px #1faa4c33;transform:rotate(-10deg)}
+.badge small{display:block;font-size:15px;letter-spacing:1.5px;margin-top:6px}
+</style></head>
+<body><div class="c">
+<div class="grid"></div>
+<svg class="chart" viewBox="0 0 1080 420" preserveAspectRatio="none">
+ <defs><linearGradient id="a" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1faa4c" stop-opacity=".28"/><stop offset="1" stop-color="#1faa4c" stop-opacity="0"/></linearGradient></defs>
+ <path d="M0 400 L90 370 L170 385 L260 330 L340 345 L430 280 L520 300 L610 230 L700 250 L790 170 L880 190 L980 90 L1080 60 L1080 420 L0 420Z" fill="url(#a)"/>
+ <path d="M0 400 L90 370 L170 385 L260 330 L340 345 L430 280 L520 300 L610 230 L700 250 L790 170 L880 190 L980 90 L1080 60" fill="none" stroke="#1faa4c" stroke-width="4"/>
+</svg>
+<div class="top">
+ <div class="logo"><div class="mark"><svg width="24" height="24" viewBox="0 0 24 24"><path d="M4 16l5-5 4 4 7-8" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div><span>STO<span class="x">X</span>KART</span></div>
+ <div class="pill">SMARTTRADER PLAN</div>
+</div>
+<h1>Your whole month of trading. <em>One bill.</em></h1>
+<p class="sub">Unlimited trades. <b>₹0 brokerage</b> per order. Just <b class="g">₹99/month</b> with SmartTrader.</p>
+
+<div class="receipt">
+ <div class="rh">TRADING BILL<small>DECEMBER · SMARTTRADER</small></div>
+ <div class="dash"></div>
+ <div class="row"><span>Orders placed</span><span>Unlimited</span></div>
+ <div class="row"><span>Brokerage/order</span><span class="g">₹0.00</span></div>
+ <div class="row"><span>Charts & data</span><span class="g">Included</span></div>
+ <div class="row"><span>Hidden extras</span><span>None</span></div>
+ <div class="dash"></div>
+ <div class="total"><span class="l">TOTAL</span><span class="v">₹99<small>/mo</small></span></div>
+ <div class="barcode"></div>
+ <div class="bar">THANK YOU · TRADE MORE</div>
+ <div class="paid">PAID ✓</div>
+</div>
+
+<div class="badge"><div>₹0<small>BROKERAGE</small></div></div>
+
+<div class="cta">Say yes to SmartTrader →</div>
+<div class="foot"><p class="fine">Exchange, statutory charges and taxes apply. Investments in securities market are subject to market risks; read all related documents carefully before investing.</p><div class="perks"><span>✓</span> Unlimited trades<br><span>✓</span> Multichart &amp; market data</div></div>
+</div></body></html>
